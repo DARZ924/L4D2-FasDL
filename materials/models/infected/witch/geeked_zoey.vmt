@@ -1,0 +1,18 @@
+VertexLitGeneric
+{
+$basetexture "models/infected/witch/Geeked_Zoey"
+$bumpmap "models/infected/witch/Geeked_Zoey_n"
+$lightwarptexture "models\survivors\coach\coach_head_wrp"
+$allowdiffusemodulation 0
+$nocull 1
+$selfillumtint "[.8 .8 .8]"
+Proxies
+{
+AnimatedTexture
+{
+animatedTextureVar $basetexture
+animatedTextureFrameNumVar $frame
+animatedTextureFrameRate 12
+}
+}
+}

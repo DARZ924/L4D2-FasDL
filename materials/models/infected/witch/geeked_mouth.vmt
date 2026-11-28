@@ -1,0 +1,8 @@
+VertexLitGeneric
+{
+	$basetexture "models/infected/witch/Geeked_mouth"
+$lightwarptexture "models\survivors\coach\coach_head_wrp"
+	"$model" 1
+        $allowdiffusemodulation 0
+	"$clientshader" "MouthShader"
+}

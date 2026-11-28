@@ -1,0 +1,8 @@
+VertexLitGeneric
+{
+$basetexture "models/infected/witch/Geeked_Hair"
+$lightwarptexture "models\survivors\coach\coach_head_wrp"
+$allowdiffusemodulation 0
+$translucent 1
+$nocull 1
+}
