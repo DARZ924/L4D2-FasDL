@@ -1,0 +1,6 @@
+"UnlitGeneric"
+{
+ "$basetexture" "ci_motd/pesadilla_panel_v2"
+ "$ignorez" "1"
+ "$nofog" "1"
+}
