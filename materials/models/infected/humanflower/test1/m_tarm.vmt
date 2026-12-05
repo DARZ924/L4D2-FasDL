@@ -1,0 +1,5 @@
+"VertexLitGeneric"
+{
+ "$basetexture" "models/infected/humanflower/test1/m_tarm"
+ "$surfaceprop" "flesh"
+}
