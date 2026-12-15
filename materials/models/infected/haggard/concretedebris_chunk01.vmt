@@ -1,0 +1,29 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "models/infected/haggard/haggard_javelin_color"
+	"$bumpmap" "models/infected/haggard/haggard_javelin_normal"
+	"$lightwarptexture" "models\survivors\coach\coach_head_wrp"
+	"$halflambert" "0"
+	"$diffuseexp" "1"
+	"$ambientocclusion" "1"
+	"$allowdiffusemodulation" "1"
+	"$phong" "1"
+	"$phongboost" "2.4"
+	"$phongexponent" "16"
+	"$phongtint" "[0.90 0.92 0.96]"
+	"$phongfresnelranges" "[0.1 0.45 1.0]"
+	"$detail" "models/infected/common/l4d2/ci_burning"
+	"$seamless_detail" "1"
+	"$seamless_scale" ".005"
+	"$detailscale" "4"
+	"$detailblendfactor" ".001"
+	"$detailblendmode" "2"
+	"$bbqamount" "1"
+	"$BurnLevel" "0"
+	"Proxies"
+	{
+		"BBQLevel" { "resultVar" "$bbqamount" }
+		"BurnLevel" { "resultVar" "$burnlevel" }
+		"Equals" { "srcVar1" "$BurnLevel" "resultVar" "$detailblendfactor" }
+	}
+}
