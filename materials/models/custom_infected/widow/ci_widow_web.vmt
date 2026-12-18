@@ -1,0 +1,7 @@
+"UnlitGeneric"
+{
+    "$basetexture" "models/custom_infected/widow/ci_widow_web"
+    "$model" "1"
+    "$translucent" "1"
+    "$nocull" "1"
+}
