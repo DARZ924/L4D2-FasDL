@@ -1,0 +1,11 @@
+"VertexLitGeneric"
+{
+    "$basetexture" "models/custom_infected/gargoyle/gargoyle_body"
+    "$bumpmap" "models/custom_infected/gargoyle/gargoyle_normal"
+    "$phong" "1"
+    "$phongexponent" "18"
+    "$phongboost" "0.6"
+    "$phongfresnelranges" "[0.15 0.5 1]"
+    "$nodecal" "1"
+    "$nocull" "1"
+}
