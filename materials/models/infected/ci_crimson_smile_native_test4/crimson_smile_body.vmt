@@ -1,9 +1,0 @@
-"VertexLitGeneric"
-{
-    "$basetexture" "models/infected/ci_crimson_smile_native_test4/crimson_smile_body"
-    "$bumpmap" "models/infected/ci_crimson_smile_native_test4/crimson_smile_normal"
-    "$phong" "1"
-    "$phongexponent" "12"
-    "$phongboost" "0.18"
-    "$phongfresnelranges" "[0.1 0.35 1]"
-}
