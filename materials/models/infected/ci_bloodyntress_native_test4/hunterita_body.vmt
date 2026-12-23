@@ -1,0 +1,9 @@
+"VertexLitGeneric"
+{
+    "$basetexture" "models/infected/ci_bloodyntress_native_test4/hunterita_body"
+    "$bumpmap" "models/infected/ci_bloodyntress_native_test4/hunterita_normal"
+    "$phong" "1"
+    "$phongexponent" "12"
+    "$phongboost" "0.18"
+    "$phongfresnelranges" "[0.1 0.35 1]"
+}
