@@ -1,0 +1,9 @@
+"UnlitGeneric"
+{
+    "$basetexture" "models/infected/ci_crimson_wraith/cw_tongue_test11"
+    "$translucent" "1"
+    "$vertexcolor" "1"
+    "$vertexalpha" "1"
+    "$additive" "0"
+    "$nocull" "1"
+}
