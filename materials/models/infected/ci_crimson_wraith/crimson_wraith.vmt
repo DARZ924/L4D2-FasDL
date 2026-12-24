@@ -1,0 +1,7 @@
+"VertexLitGeneric"
+{
+    "$basetexture" "models/infected/ci_crimson_wraith/crimson_wraith"
+    "$bumpmap" "models/infected/ci_crimson_wraith/crimson_wraith_normal"
+    "$surfaceprop" "flesh"
+    "$nodecal" "1"
+}
