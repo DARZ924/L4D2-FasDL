@@ -1,0 +1,7 @@
+"VertexLitGeneric"
+{
+    "$basetexture" "models/custom_infected/bilewing/bilewing_color"
+    "$bumpmap" "models/custom_infected/bilewing/bilewing_normal"
+    "$surfaceprop" "flesh"
+    "$model" "1"
+}
