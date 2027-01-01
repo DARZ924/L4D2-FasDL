@@ -1,0 +1,11 @@
+"VertexLitGeneric"
+{
+ "$basetexture" "models/custom_infected/earthmaw_venom_test3/earthmaw_venom"
+ "$phong" "1"
+ "$phongexponent" "30"
+ "$phongboost" "1.5"
+ "$phongfresnelranges" "[0.15 0.5 1]"
+ "$selfillum" "1"
+ "$selfillumtint" "[0.38 0.15 0.55]"
+ "$nodecal" "1"
+}
