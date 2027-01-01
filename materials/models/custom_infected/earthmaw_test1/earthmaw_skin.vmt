@@ -1,0 +1,11 @@
+"VertexLitGeneric"
+{
+ "$basetexture" "models/custom_infected/earthmaw_test1/earthmaw_skin"
+ "$bumpmap" "models/custom_infected/earthmaw_test1/earthmaw_normal"
+ "$surfaceprop" "flesh"
+ "$phong" "1"
+ "$phongexponent" "9"
+ "$phongboost" "0.25"
+ "$phongfresnelranges" "[0.1 0.3 0.7]"
+ "$nodecal" "1"
+}
