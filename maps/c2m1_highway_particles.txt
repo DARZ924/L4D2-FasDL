@@ -1,0 +1,5 @@
+particles_manifest
+{
+    "file" "particles/ci_cp_marker_test1.pcf"
+    "file" "particles/ci_cp_marker_fastdl_test2.pcf"
+}
