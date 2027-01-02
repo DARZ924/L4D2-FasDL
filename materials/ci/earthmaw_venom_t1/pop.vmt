@@ -1,0 +1,9 @@
+"UnlitGeneric"
+{
+ "$basetexture" "ci/earthmaw_venom_t1/pop"
+ "$translucent" "1"
+ "$vertexcolor" "1"
+ "$vertexalpha" "1"
+ "$nocull" "1"
+ "$nodecal" "1"
+}
